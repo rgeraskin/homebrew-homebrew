@@ -5,23 +5,23 @@
 class Awsssologin < Formula
   desc "AWS SSO Login Headless Automation"
   homepage "https://github.com/rgeraskin/awsssologin"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   depends_on "awscli"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.0/awsssologin_Darwin_x86_64.tar.gz"
-      sha256 "f88a1579ea0f474408abf70e70492557a9c16bbec0a71a482eff84bc05df7a35"
+      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.1/awsssologin_Darwin_x86_64.tar.gz"
+      sha256 "bc86face7ca35018110ea2074f685c7d88ab6a4f75d8d18b9a87043ec07f8afd"
 
       define_method(:install) do
         bin.install "awsssologin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.0/awsssologin_Darwin_arm64.tar.gz"
-      sha256 "65135cc8896bbd69d062169bb65b6219b53a476c2a3a989b66f0fb4f208b4c92"
+      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.1/awsssologin_Darwin_arm64.tar.gz"
+      sha256 "3f7f5849a95ee6a2a10641886613f628a0afa813733d85689fdc5ac2aefb8915"
 
       define_method(:install) do
         bin.install "awsssologin"
@@ -31,15 +31,15 @@ class Awsssologin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.0/awsssologin_Linux_x86_64.tar.gz"
-      sha256 "2b0f14b4f595057ce9f001a30f1bd2c203a65d16f26dd87f533597e2ce0d9b66"
+      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.1/awsssologin_Linux_x86_64.tar.gz"
+      sha256 "60c429d39ddaf1efeb5b029ed964d40c9fe663ea415033f05afa862820f0e451"
       define_method(:install) do
         bin.install "awsssologin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.0/awsssologin_Linux_arm64.tar.gz"
-      sha256 "f2153af587dde4d7b83364bd52d04b5b4460119755dd5f987a71d189e04ec89f"
+      url "https://github.com/rgeraskin/awsssologin/releases/download/v0.4.1/awsssologin_Linux_arm64.tar.gz"
+      sha256 "74300f48ec80610c9e19883f2872f3792170f415bad951ce14314ec2285fde15"
       define_method(:install) do
         bin.install "awsssologin"
       end
