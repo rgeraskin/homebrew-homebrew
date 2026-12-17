@@ -25,10 +25,8 @@ cask "valheim-mod-pusher" do
 
   binary "#{appdir}/Valheim Mod Pusher.app/Contents/MacOS/valheim-mod-pusher"
 
-  postflight do
-    if OS.mac?
-      system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Valheim Mod Pusher.app"]
-    end
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Valheim Mod Pusher.app"]
   end
 
   zap trash: [
