@@ -3,13 +3,13 @@ class DumpPsqlRolesGrants < Formula
 
   desc "Dump Postgres Roles and Grants"
   homepage "https://github.com/rgeraskin/dump_psql_roles_grants"
-  license "MIT"
-
   url "https://files.pythonhosted.org/packages/02/12/4b600dba2d3721faae5695346f16e2e53906514de6078795115b20e22f55/dump_psql_roles_grants-0.3.1.tar.gz"
   sha256 "0aa661a9e3783ed06d407c5a45f8ff1245d9be27d09c232170e17373a96a3f44"
+  license "MIT"
 
-  depends_on "python3"
   depends_on "libpq"
+  depends_on "libyaml"
+  depends_on "python3"
 
   resource "asttokens" do
     url "https://files.pythonhosted.org/packages/45/1d/f03bcb60c4a3212e15f99a56085d93093a497718adf828d050b9d675da81/asttokens-2.4.1.tar.gz"
@@ -145,8 +145,6 @@ class DumpPsqlRolesGrants < Formula
     url "https://files.pythonhosted.org/packages/74/5b/e025d02cb3b66b7b76093404392d4b44343c69101cc85f4d180dd5784717/tzdata-2024.1.tar.gz"
     sha256 "2674120f8d891909751c38abcdfd386ac0a5a1127954fbc332af6b5ceae07efd"
   end
-
-
 
   def install
     virtualenv_create(libexec, "python3")
