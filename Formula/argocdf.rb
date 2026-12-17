@@ -46,4 +46,8 @@ class Argocdf < Formula
       end
     end
   end
+
+  test do
+    system "#{bin}/argocdf", "version"
+  end
 end
